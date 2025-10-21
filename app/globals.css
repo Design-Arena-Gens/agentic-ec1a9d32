@@ -1,0 +1,112 @@
+:root {
+  --bg: #0b1020;
+  --panel: #121a35;
+  --text: #e8ecf8;
+  --muted: #b6c0e0;
+  --accent: #6ea8fe;
+  --accent-2: #7bdcb5;
+  --danger: #ff6b6b;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: radial-gradient(1200px 800px at 20% 10%, #101940, var(--bg)), var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.card {
+  background: linear-gradient(180deg, #141c3c 0%, #0f1630 100%);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.muted { color: var(--muted); }
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.row { display: flex; gap: 12px; flex-wrap: wrap; }
+
+.textarea {
+  width: 100%;
+  min-height: 160px;
+  resize: vertical;
+  padding: 14px 14px;
+  border-radius: 12px;
+  background: #0b1230;
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,0.08);
+  outline: none;
+}
+.textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(110,168,254,0.25); }
+
+.input, .select {
+  min-width: 140px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #0b1230;
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,0.08);
+  outline: none;
+}
+.input:focus, .select:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(110,168,254,0.25); }
+
+.button {
+  padding: 12px 16px;
+  background: linear-gradient(180deg, #67a5ff, #3b82f6);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.button[disabled] { opacity: 0.5; cursor: not-allowed; }
+
+.secondary {
+  background: #0b1230;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.audio {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(110,168,254,0.15);
+  color: var(--accent);
+  font-size: 12px;
+}
+
+.footer { margin-top: 10px; display:flex; gap:10px; align-items:center; }
